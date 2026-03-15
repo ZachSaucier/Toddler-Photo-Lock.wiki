@@ -20,4 +20,4 @@ Triple-click the side button (or Home button) and then enter the passcode that y
 
 ## How do I report an issue?
 
-TODO
+[Create an issue](https://github.com/ZachSaucier/Toddler-Photo-Lock/issues) here on GitHub (click "Create issue").
