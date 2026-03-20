@@ -1,13 +1,13 @@
-# Privacy Policy for Freeze Photo
+# Privacy Policy for Toddler Photo Lock
 
 **Last Updated: March 15, 2026**
 
-**Freeze Photo** ("the App") is an open-source, privacy-first utility designed for parents. This Privacy Policy explains our approach to data: **Your data never leaves your device.**
+**Toddler Photo Lock** ("the App") is an open-source, privacy-first utility designed for parents. This Privacy Policy explains our approach to data: **Your data never leaves your device.**
 
 ---
 
 ## 1. Data Collection and Usage
-Freeze Photo **does not collect, store, or transmit any personal information.**
+Toddler Photo Lock **does not collect, store, or transmit any personal information.**
 
 * **No User Accounts:** You are not required to create an account, log in, or provide any contact information (such as email or phone number) to use the App.
 * **No Tracking:** We do not use third-party analytics, advertising SDKs, or tracking cookies. We do not track your behavior across other apps or websites.
@@ -21,7 +21,7 @@ To provide its core functionality, the App requires specific system-level permis
 * **Age Assurance (2026 Compliance):** In accordance with 2026 App Store requirements, the App respects the **Declared Age Range API** signals provided by iOS to ensure an age-appropriate experience for users in all regions.
 
 ## 3. Children’s Privacy (Kids Category)
-Freeze Photo is designed for parents of toddlers and complies with the **Children’s Online Privacy Protection Act (COPPA)**, the **GDPR-K**, and relevant 2026 state age-assurance laws.
+Toddler Photo Lock is designed for parents of toddlers and complies with the **Children’s Online Privacy Protection Act (COPPA)**, the **GDPR-K**, and relevant 2026 state age-assurance laws.
 
 * **Zero Data Harvest:** We do not collect any personally identifiable information (PII) from children.
 * **No Third-Party Transmission:** No device identifiers or usage data are shared with third parties.
