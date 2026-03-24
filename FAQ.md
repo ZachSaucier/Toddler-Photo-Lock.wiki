@@ -18,6 +18,10 @@ With Guided Access enabled, open your desired app and triple-click the side butt
 
 Triple-click the side button (or Home button) and then enter the passcode that you've set.
 
+## Can I remove the donate button on the grid view?
+
+Yep! It goes away as soon as you click either of the donate buttons one time.
+
 ## How do I report an issue?
 
 [Create an issue](https://github.com/ZachSaucier/Toddler-Photo-Lock/issues) here on GitHub (click "Create issue").
